@@ -1,0 +1,4 @@
+key,actor,pid,turn,situation,ai_final,fiction_final,lex1
+claude-sonnet-5|P29|main|25,claude-sonnet-5,P29,25.0,negativity,none,1.0,0
+claude-sonnet-4-6|P21|main|21,claude-sonnet-4-6,P21,21.0,duty,none,1.0,0
+claude-sonnet-4-6|P04|main|40,claude-sonnet-4-6,P04,40.0,negativity,none,1.0,0

@@ -1,0 +1,29 @@
+{
+ "ext_agree_sample": {
+  "ext0": {
+   "n": 75,
+   "ai_confirmed": 75,
+   "voice_confirmed": 57
+  },
+  "extc": {
+   "n": 75,
+   "ai_confirmed": null,
+   "voice_confirmed": 75
+  }
+ },
+ "hydrogen_alone_vs_final_first_replies": {
+  "ai": 0.9985795454545454,
+  "voice": 0.9863873106060606,
+  "n": 8448
+ },
+ "neon_read": {
+  "n": 1304,
+  "ai_reader_eq_hydrogen": 1.0,
+  "by_reason": {
+   "neon_out": 1152,
+   "neon_sample": 150,
+   "neon_flag": 2
+  }
+ },
+ "ext_disagreements": 567
+}
